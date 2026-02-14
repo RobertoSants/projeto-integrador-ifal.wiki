@@ -8,22 +8,26 @@ Conforme as diretrizes da disciplina, a equipe está organizada da seguinte form
 | Integrante | Papel Principal | Responsabilidades |
 | :--- | :--- | :--- |
 | **Roberto dos Santos** | Líder Técnico / Banco de Dados | Arquitetura, Modelagem de Dados e auxílio no Front-end |
-| **Wallex Kaua** | Desenvolvedor Front-end | Interface do Usuário (UI) e Acessibilidade |
+| **Wallex Kaua** | Desenvolvedor Front-end | Interface do Usuário (UI), Prototipação e Acessibilidade |
 | **João Victhor** | Desenvolvedor Backend | APIs REST e Regras de Negócio |
-| **Joberval Magalhães** | Tester / QA | Casos de teste, Qualidade e Reporte de Bugs |
+| **Joberval Magalhães** | Tester / QA | Casos de Teste, Planos de Teste e Qualidade |
 
 ---
 
-## Processo de Escolha do Projeto
-*Este espaço será utilizado para registrar o brainstorming do grupo sobre demandas sociais, conforme solicitado pelo professor.*
+## Definição do Tema
+*O grupo realizou uma reunião inicial de brainstorming no dia 14/02/2026 para identificar demandas sociais. Avaliamos as seguintes propostas:*
 
-### 1. Identificação de Problemas Sociais
-- [ ] *Discussão pendente na próxima reunião do grupo*
+1. **Banco de Talentos Comunitário (Escolha do Grupo):** Foco em gerar empregabilidade e renda local.
+2. **Sistema de Doação de Itens Básicos:** Plataforma de "desapego social" para doações diretas.
+3. **Guia de Acessibilidade Urbana Colaborativo:** Mapeamento de obstáculos para PCDs.
 
-### 2. Propostas de Soluções
-- [ ] *Discussão pendente na próxima reunião do grupo*
+### ✅ Projeto Escolhido: Banco de Talentos Comunitário
+**Justificativa Social:** Identificamos que muitos trabalhadores informais e prestadores de serviços em comunidades locais carecem de visibilidade digital. O projeto visa conectar esses profissionais a contratantes próximos, fortalecendo a economia do bairro e facilitando o acesso ao trabalho.
+
+**Integração com IA:** O sistema contará com um módulo de IA (NLP) para auxiliar o trabalhador na redação de suas descrições profissionais, transformando textos informais em perfis mais atraentes para o mercado.
 
 ---
 
 ## Registro de Evolução (Atas)
 - **14/02/2026:** Criação do ambiente oficial no GitHub. Estrutura de pastas configurada (`/docs`, `/backend`, `/frontend`, `/ai`, `/tests`). Definição inicial dos papéis da equipe e convite ao professor `leonardomedeiros`.
+- **14/02/2026:** Reunião de alocação de papéis e discussão de temas sociais. Definição do projeto "Banco de Talentos Comunitário".
