@@ -1,4 +1,4 @@
-# Home - Projeto Integrador (PINT1123)
+# Home - Banco de Talentos Comunitário (PINT1123)
 
 Bem-vindos ao espaço oficial de discussão, registro e tomada de decisão do nosso projeto.
 
