@@ -10,7 +10,7 @@ Conforme as diretrizes da disciplina, a equipe está organizada da seguinte form
 | **Roberto dos Santos** | Líder Técnico / Gerente | Arquitetura, Gestão de Projeto (Kanban) e Engenharia de Qualidade |
 | **Wallex Kaua** | Desenvolvedor Front-end | Interface do Usuário (UI), Prototipação e Acessibilidade |
 | **João Victhor** | Desenvolvedor Backend | APIs REST e Regras de Negócio |
-| **Joberval Magalhães** | Tester | Execução de Casos de Teste e Reporte de Qualidade |
+| **Joberval Magalhães** | Tester / QA | Execução de Casos de Teste e Reporte de Qualidade |
 | **Marcelo Feitoza** | Desenvolvedor de IA | Implementação do módulo de NLP (Processamento de Linguagem Natural) |
 | **Thiago Luiz** | Desenvolvedor Front-end | Interface do Usuário (UI), Prototipação e Acessibilidade |
 | **Leonardo Ferro** | Banco de Dados | Modelagem de Dados, SQL e Persistência |
@@ -29,7 +29,7 @@ Conforme as diretrizes da disciplina, a equipe está organizada da seguinte form
 
 **Integração com IA:** O sistema contará com um módulo de IA (NLP) para auxiliar o trabalhador na redação de suas descrições profissionais, transformando textos informais em perfis mais atraentes para o mercado.
 
-**Metodologia de Desenvolvimento:** O grupo utiliza a metodologia ágil Scrum/Kanban, com o fluxo de trabalho centralizado no GitHub através de Issues, Branches e Pull Requests.
+**Metodologia de Desenvolvimento:** O grupo utiliza a metodologia ágil Scrum/Kanban, com o fluxo de trabalho centralizado no GitHub através de Issues, Branches e Pull Requests. As tarefas são gerenciadas via GitHub Projects com visibilidade de produtividade por integrante.
 
 ---
 
@@ -38,3 +38,4 @@ Conforme as diretrizes da disciplina, a equipe está organizada da seguinte form
 - **14/02/2026:** Reunião de alocação de papéis e discussão de temas sociais. Definição do projeto "Banco de Talentos Comunitário".
 - **01/03/2026:** Reunião de alinhamento e expansão da equipe. Entrada de novos membros (Marcelo, Thiago e Leonardo) e redistribuição de responsabilidades técnicas.
 - **16/03/2026:** Atualização da Wiki e preparação para a Avaliação 1 (Pitch do Projeto). Definição da metodologia de desenvolvimento e funções finais da equipe.
+- **21/03/2026:** Refinamento da arquitetura de documentação (subpastas `/database`, `/backend` e `/prototipos`). Criação do Milestone "Avaliação 1 - Pitch" e distribuição de Issues técnicas para todo o time no Kanban.
