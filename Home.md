@@ -7,11 +7,11 @@ Conforme as diretrizes da disciplina, a equipe está organizada da seguinte form
 
 | Integrante | Papel Principal | Responsabilidades |
 | :--- | :--- | :--- |
-| **Roberto dos Santos** | Líder Técnico | Arquitetura de software e auxílio técnico geral |
+| **Roberto dos Santos** | Líder Técnico / Gerente | Arquitetura, Gestão de Projeto (Kanban) e Engenharia de Qualidade |
 | **Wallex Kaua** | Desenvolvedor Front-end | Interface do Usuário (UI), Prototipação e Acessibilidade |
 | **João Victhor** | Desenvolvedor Backend | APIs REST e Regras de Negócio |
-| **Joberval Magalhães** | Tester / QA | Casos de Teste, Planos de Teste e Qualidade |
-| **Marcelo Feitoza** | A definir | A definir |
+| **Joberval Magalhães** | Tester | Execução de Casos de Teste e Reporte de Qualidade |
+| **Marcelo Feitoza** | Desenvolvedor de IA | Implementação do módulo de NLP (Processamento de Linguagem Natural) |
 | **Thiago Luiz** | Desenvolvedor Front-end | Interface do Usuário (UI), Prototipação e Acessibilidade |
 | **Leonardo Ferro** | Banco de Dados | Modelagem de Dados, SQL e Persistência |
 
@@ -29,9 +29,12 @@ Conforme as diretrizes da disciplina, a equipe está organizada da seguinte form
 
 **Integração com IA:** O sistema contará com um módulo de IA (NLP) para auxiliar o trabalhador na redação de suas descrições profissionais, transformando textos informais em perfis mais atraentes para o mercado.
 
+**Metodologia de Desenvolvimento:** O grupo utiliza a metodologia ágil Scrum/Kanban, com o fluxo de trabalho centralizado no GitHub através de Issues, Branches e Pull Requests.
+
 ---
 
 ## Registro de Evolução (Atas)
 - **14/02/2026:** Criação do ambiente oficial no GitHub. Estrutura de pastas configurada (`/docs`, `/backend`, `/frontend`, `/ai`, `/tests`). Definição inicial dos papéis da equipe e convite ao professor `leonardomedeiros`.
 - **14/02/2026:** Reunião de alocação de papéis e discussão de temas sociais. Definição do projeto "Banco de Talentos Comunitário".
-- **01/03/2026:** Reunião de alinhamento e expansão da equipe. Entrada de novos membros (Marcelo, Thiago e Leonardo) e redistribuição de responsabilidades técnicas.".
+- **01/03/2026:** Reunião de alinhamento e expansão da equipe. Entrada de novos membros (Marcelo, Thiago e Leonardo) e redistribuição de responsabilidades técnicas.
+- **16/03/2026:** Atualização da Wiki e preparação para a Avaliação 1 (Pitch do Projeto). Definição da metodologia de desenvolvimento e funções finais da equipe.
